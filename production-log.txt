@@ -220,3 +220,304 @@ L02-02 (16)
 40.1  L11-02 (94)
 49.8  L11-05 (95)
 56.2  L11-11 (97)
+
+
+סבב שלישי • קול א׳ • קבצים 29–52 • 235 קטעים נוספים
+מצטבר 380 קטעים מתוך 393. קובצי גלם ללא האזנה, בדיקת שמע, המרה או חיתוך.
+זמני התחלה מתוכננים בשניות בלבד. המספר בסוגריים הוא המיקום בקובץ המקורי החל מ־1.
+
+29.wav
+0.4  L11-17 (98)
+7.3  L11-20 (99)
+
+30.wav
+0.4  L12-title (100)
+4  L12-01 (101)
+10  L12-02 (102)
+21.1  L12-03 (103)
+29.9  L12-09 (104)
+37.8  L12-16 (105)
+50.4  L12-23 (106)
+58.3  L13-title (107)
+61.5  L13-01 (108)
+
+31.wav
+0.4  L13-02 (109)
+11.1  L13-40 (113)
+15.2  L15-title (114)
+17.9  L15-01 (115)
+31.4  L15-02 (116)
+46.8  L15-10 (117)
+55.1  L15-18 (118)
+
+32.wav
+0.4  L14-title (119)
+4  L14-01 (120)
+10.9  L14-02 (121)
+23.5  L14-03 (122)
+36.1  L14-04 (123)
+49.1  L14-05 (124)
+62.6  L14-06 (125)
+
+33.wav
+0.4  L14-07 (126)
+19.1  L14-08 (127)
+40.6  L14-09 (128)
+52.7  L14-12q (129)
+56.3  L14-13q (131)
+59.9  L14-13a (132)
+65.4  L14-14q (133)
+
+34.wav
+0.4  L14-14a (134)
+6.8  L14-15 (135)
+
+35.wav
+0.4  ex-lesson-skip-note (159)
+
+36.wav
+0.4  ex-taam-hunt-silluq (164)
+7.3  ex-taam-hunt-etnachta (165)
+13.7  ex-taam-hunt-segol (166)
+20.1  ex-taam-hunt-shalshelet (167)
+26.6  ex-taam-hunt-zakef_katan (168)
+33.5  ex-taam-hunt-zakef_gadol (169)
+40.4  ex-taam-hunt-tipcha (170)
+46.8  ex-taam-hunt-revii (171)
+53.2  ex-taam-hunt-zarka (172)
+59.7  ex-taam-hunt-pashta (173)
+
+37.wav
+0.4  ex-taam-hunt-yetiv (174)
+6.8  ex-taam-hunt-tevir (175)
+13.2  ex-taam-hunt-geresh (176)
+20.1  ex-taam-hunt-gershayim (177)
+26.6  ex-taam-hunt-karnei_para (178)
+33.5  ex-taam-hunt-telisha_gedola (179)
+40.4  ex-taam-hunt-pazer (180)
+46.8  ex-taam-hunt-munach_legarmeh (181)
+53.7  ex-taam-hunt-munach (182)
+60.2  ex-taam-hunt-mahpach (183)
+
+38.wav
+0.4  ex-taam-hunt-merkha (184)
+6.8  ex-taam-hunt-merkha_kefula (185)
+13.7  ex-taam-hunt-darga (186)
+20.1  ex-taam-hunt-kadma (187)
+26.6  ex-taam-hunt-telisha_ketana (188)
+33.5  ex-taam-hunt-yerach_ben_yomo (189)
+
+39.wav
+0.4  fb-correct-silluq (216)
+4  fb-correct-etnachta (217)
+7.2  fb-correct-segol (218)
+10.4  fb-correct-shalshelet (219)
+13.6  fb-correct-zakef_katan (220)
+17.2  fb-correct-zakef_gadol (221)
+20.8  fb-correct-tipcha (222)
+24  fb-correct-revii (223)
+27.2  fb-correct-zarka (224)
+30.4  fb-correct-pashta (225)
+33.6  fb-correct-yetiv (226)
+36.8  fb-correct-tevir (227)
+40  fb-correct-geresh (228)
+43.6  fb-correct-gershayim (229)
+46.8  fb-correct-karnei_para (230)
+
+40.wav
+0.4  fb-correct-telisha_gedola (231)
+4  fb-correct-pazer (232)
+7.2  fb-correct-munach_legarmeh (233)
+10.8  fb-correct-munach (234)
+14  fb-correct-mahpach (235)
+17.2  fb-correct-merkha (236)
+20.4  fb-correct-merkha_kefula (237)
+24  fb-correct-darga (238)
+27.2  fb-correct-kadma (239)
+30.4  fb-correct-telisha_ketana (240)
+34  fb-correct-yerach_ben_yomo (241)
+
+41.wav
+0.4  fb-answer-silluq (242)
+4.5  fb-answer-etnachta (243)
+8.1  fb-answer-segol (244)
+11.7  fb-answer-shalshelet (245)
+15.3  fb-answer-zakef_katan (246)
+19.4  fb-answer-zakef_gadol (247)
+23.5  fb-answer-tipcha (248)
+27.1  fb-answer-revii (249)
+30.7  fb-answer-zarka (250)
+34.3  fb-answer-pashta (251)
+37.9  fb-answer-yetiv (252)
+41.5  fb-answer-tevir (253)
+45.1  fb-answer-geresh (254)
+49.2  fb-answer-gershayim (255)
+52.8  fb-answer-karnei_para (256)
+
+42.wav
+0.4  fb-answer-telisha_gedola (257)
+4.5  fb-answer-pazer (258)
+8.1  fb-answer-munach_legarmeh (259)
+12.2  fb-answer-munach (260)
+15.8  fb-answer-mahpach (261)
+19.4  fb-answer-merkha (262)
+23  fb-answer-merkha_kefula (263)
+27.1  fb-answer-darga (264)
+30.7  fb-answer-kadma (265)
+34.3  fb-answer-telisha_ketana (266)
+38.4  fb-answer-yerach_ben_yomo (267)
+
+43.wav
+0.4  hint-group-silluq (272)
+4  hint-group-etnachta (273)
+7.2  hint-group-segol (274)
+10.4  hint-group-shalshelet (275)
+13.6  hint-group-zakef_katan (276)
+17.2  hint-group-zakef_gadol (277)
+20.8  hint-group-tipcha (278)
+24  hint-group-revii (279)
+27.2  hint-group-zarka (280)
+30.4  hint-group-pashta (281)
+33.6  hint-group-yetiv (282)
+36.8  hint-group-tevir (283)
+40  hint-group-geresh (284)
+43.6  hint-group-gershayim (285)
+46.8  hint-group-karnei_para (286)
+
+44.wav
+0.4  hint-group-telisha_gedola (287)
+4  hint-group-pazer (288)
+7.2  hint-group-munach_legarmeh (289)
+10.8  hint-group-munach (290)
+14  hint-group-mahpach (291)
+17.2  hint-group-merkha (292)
+20.4  hint-group-merkha_kefula (293)
+24  hint-group-darga (294)
+27.2  hint-group-kadma (295)
+30.4  hint-group-telisha_ketana (296)
+34  hint-group-yerach_ben_yomo (297)
+38.1  hint-need-mafsik (298)
+41.3  hint-need-mesharet (299)
+44.5  hint-need-madgish (300)
+
+45.wav
+0.4  hint-place-silluq (301)
+4.5  hint-place-etnachta (302)
+8.1  hint-place-segol (303)
+11.7  hint-place-shalshelet (304)
+15.3  hint-place-zakef_katan (305)
+19.4  hint-place-zakef_gadol (306)
+23.5  hint-place-tipcha (307)
+27.1  hint-place-revii (308)
+30.7  hint-place-zarka (309)
+34.3  hint-place-pashta (310)
+37.9  hint-place-yetiv (311)
+41.5  hint-place-tevir (312)
+45.1  hint-place-geresh (313)
+49.2  hint-place-gershayim (314)
+52.8  hint-place-karnei_para (315)
+
+46.wav
+0.4  hint-place-telisha_gedola (316)
+4.5  hint-place-pazer (317)
+8.1  hint-place-munach_legarmeh (318)
+12.2  hint-place-munach (319)
+15.8  hint-place-mahpach (320)
+19.4  hint-place-merkha (321)
+23  hint-place-merkha_kefula (322)
+27.1  hint-place-darga (323)
+30.7  hint-place-kadma (324)
+34.3  hint-place-telisha_ketana (325)
+38.4  hint-place-yerach_ben_yomo (326)
+
+47.wav
+0.4  hint-here-above (327)
+4.5  hint-here-below (328)
+8.6  hint-stronger-tipcha (329)
+13.2  hint-stronger-revii (330)
+17.8  hint-stronger-zarka (331)
+22.4  hint-stronger-yetiv (332)
+27  hint-stronger-tevir (333)
+31.6  hint-stronger-geresh (334)
+36.6  hint-stronger-gershayim (335)
+41.2  hint-stronger-karnei_para (336)
+46.2  hint-stronger-telisha_gedola (337)
+51.2  hint-stronger-pazer (338)
+55.8  hint-stronger-munach_legarmeh (339)
+60.8  hint-weaker-silluq (340)
+
+48.wav
+0.4  hint-weaker-etnachta (341)
+5  hint-weaker-segol (342)
+9.6  hint-weaker-shalshelet (343)
+14.2  hint-weaker-zakef_katan (344)
+19.2  hint-weaker-zakef_gadol (345)
+24.2  hint-weaker-tipcha (346)
+28.8  hint-weaker-revii (347)
+33.4  hint-weaker-zarka (348)
+38  hint-weaker-pashta (349)
+42.6  hint-weaker-yetiv (350)
+47.2  hint-weaker-tevir (351)
+
+49.wav
+0.4  fb-confused-silluq-etnachta (352)
+5  fb-confused-silluq-tipcha (353)
+9.6  fb-confused-etnachta-tipcha (354)
+13.7  fb-confused-etnachta-zakef_katan (355)
+18.3  fb-confused-segol-zarka (356)
+22.4  fb-confused-segol-revii (357)
+26.5  fb-confused-shalshelet-pazer (358)
+30.6  fb-confused-shalshelet-zarka (359)
+34.7  fb-confused-zakef_katan-zakef_gadol (360)
+39.7  fb-confused-zakef_katan-revii (361)
+44.3  fb-confused-zakef_gadol-revii (362)
+48.9  fb-confused-tipcha-merkha (363)
+53  fb-confused-tipcha-tevir (364)
+57.1  fb-confused-zarka-pashta (365)
+61.2  fb-confused-pashta-geresh (366)
+
+50.wav
+0.4  fb-confused-yetiv-mahpach (367)
+4.5  fb-confused-yetiv-pashta (368)
+8.6  fb-confused-tevir-darga (369)
+12.7  fb-confused-tevir-merkha (370)
+16.8  fb-confused-geresh-kadma (371)
+21.4  fb-confused-geresh-gershayim (372)
+26  fb-confused-gershayim-kadma (373)
+30.1  fb-confused-karnei_para-yerach_ben_yomo (374)
+35.6  fb-confused-karnei_para-pazer (375)
+40.2  fb-confused-telisha_gedola-telisha_ketana (376)
+45.2  fb-confused-telisha_gedola-pazer (377)
+49.8  fb-confused-munach_legarmeh-munach (378)
+54.4  fb-confused-munach_legarmeh-mahpach (379)
+59  fb-confused-munach-mahpach (380)
+63.1  fb-confused-munach-merkha (381)
+
+51.wav
+0.4  fb-confused-mahpach-merkha (382)
+4.5  fb-confused-merkha-merkha_kefula (383)
+9.1  fb-confused-merkha_kefula-darga (384)
+13.7  fb-confused-kadma-telisha_ketana (385)
+18.3  fb-confused-yerach_ben_yomo-mahpach (386)
+
+52.wav
+0.4  pack-haftara-title-1 (387)
+4  pack-haftara-title-2 (388)
+7.6  pack-haftara-title-3 (389)
+11.2  pack-haftara-opening (390)
+22.3  pack-section-rishon (391)
+24.5  pack-section-maftir (392)
+26.7  pack-section-haftara (393)
+
+סיכום שלושת הסבבים • 380 קטעים בקבצים שפורסמו, ב־51 קובצי גלם.
+10 קטעים לא נשלחו בשל ציטוטי פסוקים או אזכורי שמות קודש.
+5  L01-03a
+10  L01-07
+12  L01-08a
+88  L10-05
+96  L11-06
+110  L13-12
+111  L13-24
+112  L13-32
+130  L14-12a
+163  ex-adnut-note
